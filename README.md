@@ -6,9 +6,8 @@ This project analyzes applicant demographic and financial data to understand
 factors influencing loan approval decisions.
 
 ### Dataset
-- Structured dataset containing applicant income, credit history,
-  education, employment status, and loan details
-- Dataset generated for analytical modeling and experimentation
+- Dataset was generated programmatically using Python to simulate
+loan application scenarios for analytical modeling.
 
 ### Approach
 - Data cleaning and preprocessing
